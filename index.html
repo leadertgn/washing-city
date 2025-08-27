@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposition de Conception - Laverie</title>
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #28a745;
+            --light-bg: #f4f4f4;
+            --dark-bg: #e9ecef;
+            --text-color: #333;
+            --border-color: #e2e2e2;
+            --box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+            border-radius: 8px 8px 0 0;
+            box-shadow: var(--box-shadow);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: var(--primary-color);
+        }
+
+        header p {
+            font-size: 1.3em;
+            font-style: italic;
+            color: #666;
+        }
+
+        .section {
+            background: #fff;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .section-image {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .section-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: var(--box-shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #555;
+            margin-top: 20px;
+        }
+
+        .download-button {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .download-button:hover {
+            background: #218838;
+        }
+        
+        .link-note {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+            display: block;
+        }
+
+        .team-member {
+            background: var(--dark-bg);
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 4px;
+        }
+
+        .team-member h3 {
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+
+        .video-link {
+            font-weight: bold;
+            color: #0056b3;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .video-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Proposition de Conception</h1>
+            <p>Système de Laverie Centralisé & Décentralisé</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>Cahier des Charges</h2>
+            <p>
+                Ce document est la pierre angulaire de notre projet. Il décrit en détail les besoins fonctionnels, les contraintes techniques, et les objectifs globaux du système de laverie. Il sert de référence pour toutes les parties prenantes et guide le développement.
+            </p>
+            <a href="assets/washing-city-cdc-v2.pdf" class="download-button" download>Télécharger le Cahier des Charges (PDF)</a>
+        </div>
+
+        <div class="section">
+            <h2>Modélisation 3D et Vidéo de Présentation</h2>
+            <p>
+                Nous avons réalisé une modélisation 3D détaillée pour visualiser l'aspect physique et le fonctionnement du kiosque. La vidéo ci-dessous vous guide à travers notre conception.
+            </p>
+            <a href="https://drive.google.com/file/d/1ojzjxqPQXa7BvM80gIRfVDRG4y1z88eY/view?usp=drivesdk" class="video-link" target="_blank">Regarder la vidéo explicative (Google Drive)</a>
+            <a href="assets/tapis_roulant.zip" class="download-button" download>Télécharger les fichiers de Modélisation (ZIP)</a>
+            <span class="link-note">Note : Pour les problèmes de compatibilité, le fichier .zip ci-dessus contient un fichier au format .step et l'autre au format .obj.</span>
+        </div>
+
+        <div class="section">
+            <h2>Nos sources d'inspiration</h2>
+            <p>
+                La conception de notre système a été inspirée par deux concepts clés que l'on retrouve dans d'autres domaines.
+            </p>
+            
+            <h3>Le distributeur de tickets des banques</h3>
+            <p>
+                Pour la gestion du flux de clients et la simplicité de l'interface utilisateur, nous nous sommes inspirés des distributeurs de tickets des agences bancaires. Le client sélectionne la taille de son colis sur un écran central, et le système lui assigne un guichet spécifique.
+            </p>
+            <div class="section-image">
+                <img src="assets/distributeur.jpeg" alt="Image d'un distributeur de tickets de banque">
+            </div>
+
+            <h3>Le système d'axes des imprimantes 3D</h3>
+            <p>
+                Pour le rangement interne des colis, nous avons adapté le principe de déplacement de la tête d'impression. Une fois le carton de linge déposé, un bras automatisé le range sur un système de grille interne en utilisant trois axes pour un stockage dense et ordonné.
+            </p>
+            <div class="section-image">
+                <img src="assets/imprimante_3D.jpeg" alt="Image du système d'axes d'une imprimante 3D">
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Notre Équipe</h2>
+            <p>
+                Cette proposition pour le projet est le fruit du travail de notre équipe de 5 personnes.
+            </p>
+            <div class="team-member">
+                <h3>Ferdinand ATI</h3>
+                <p>Rôle : Électronicien</p>
+            </div>
+            <div class="team-member">
+                <h3>Christian DOSSOU</h3>
+                <p>Rôle : Électronicien</p>
+            </div>
+            <div class="team-member">
+                <h3>Fritzelle GANDJI</h3>
+                <p>Rôle : Développeuse systèmes embarqués</p>
+            </div>
+            <div class="team-member">
+                <h3>Marielle HOUNTONDJI</h3>
+                <p>Rôle : Développeuse systèmes embarqués</p>
+            </div>
+            <div class="team-member">
+                <h3>Eméric TOGNON</h3>
+                <p>Rôle : Développeur web et systèmes embarqués</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Groupe - 2. Tous droits réservés.</p>
+            <p>Page réalisée par Eméric TOGNON - <a href="https://leadertgn.github.io/mon-portfolio/" target="_blank">Mon portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>
